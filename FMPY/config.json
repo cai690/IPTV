@@ -22,6 +22,12 @@
       "api": "./live/gdtv.py",
       "timeZone": "Asia/Shanghai",
       "timeout": 30
+    },    
+   {
+      "name": "華視界",
+      "url": "https://huashijie.tv/index.php/live/show.html",
+      "api": "./live/huashijie.py",
+      "timeout": 30
     }
   ],
   "sites": [
